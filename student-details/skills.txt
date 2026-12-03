@@ -1,0 +1,4 @@
+sql
+devops
+aws
+linux
